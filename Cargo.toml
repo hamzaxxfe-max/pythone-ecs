@@ -1,0 +1,15 @@
+[package]
+name = "pythone-ecs"
+version = "0.1.0"
+edition = "2024"
+description = "Lock-free ECS engine with custom allocator and work-stealing scheduler"
+
+[dependencies]
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+rayon = "1"
+
+[[bench]]
+name = "ecs_bench"
+harness = false
